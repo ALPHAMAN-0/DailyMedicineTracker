@@ -1,21 +1,32 @@
-# Docs
+# Daily Medicine Tracker: documentation
 
-Documentation for the Daily medicine tracker. The docs live in this repo, next to the code.
+The Daily Medicine Tracker is a single-user Next.js and TypeScript web app. The owner checks off daily medicine doses, and the data is kept in one Google Spreadsheet, with one tab per month. The app is deployed on Vercel.
 
-## What is here
+## The five pillars
 
-| Folder | What it holds | Start here |
-|--------|---------------|------------|
-| `architecture/` | arc42 architecture, one file per section (12 sections) | [architecture/README.md](architecture/README.md) |
-| `adr/` | Architecture Decision Records | [adr/README.md](adr/README.md) |
-| `requirements/` | Requirements traceability matrix | [requirements/traceability-matrix.md](requirements/traceability-matrix.md) |
+| # | Pillar | What it answers | Start here |
+|---|--------|-----------------|------------|
+| 1 | Docs as Code | How these docs are written, reviewed and kept current | [01-docs-as-code](01-docs-as-code/README.md) |
+| 2 | arc42 | The whole architecture, in 12 standard sections | [02-arc42](02-arc42/README.md) |
+| 3 | C4 model | Architecture diagrams: context, containers, components, code | [03-c4-model](03-c4-model/README.md) |
+| 4 | ADR (MADR) | Why each significant technical decision was made | [04-adr](04-adr/README.md) |
+| 5 | RTM | Requirement, design, code and test, and the gaps | [05-rtm](05-rtm/README.md) |
 
-The setup steps and a user-level description of the app are in the repo [README](../README.md).
+## Where to start
 
-## Docs as code
+| You are | Read |
+|---------|------|
+| New to the project | [arc42 §1 Introduction](02-arc42/01-introduction-and-goals.md), then [C4 Level 1](03-c4-model/01-system-context.md) and [Level 2](03-c4-model/02-container.md) |
+| About to change the code | [Docs as Code guide](01-docs-as-code/README.md) and the [ADR index](04-adr/README.md) |
+| Reviewing or testing | [Traceability matrix](05-rtm/README.md), and the [risks in arc42 §11](02-arc42/11-risks-and-technical-debt.md) |
+| Running or deploying it | [arc42 §7 Deployment view](02-arc42/07-deployment-view.md) |
 
-- Docs live in the repo next to the code. They are Markdown files with Mermaid diagrams, which GitHub renders.
-- A change to the code that changes how it works also changes the docs, in the same pull request.
-- A new architectural decision gets a new ADR. Never rewrite an accepted ADR. To change a decision, write a new ADR that supersedes it, and mark the old one as superseded.
-- Every new requirement gets a row in the [traceability matrix](requirements/traceability-matrix.md).
-- These docs were reconstructed from the code on 2026-12-05. Items marked `(inferred)` are not stated in the repo.
+## Other documentation
+
+- [Repository README](../README.md): the setup steps (Google Cloud, the bootstrap script, local run and Vercel deployment) and a user-level description of the app.
+
+## Status
+
+| Generated | Commit | Scope |
+|-----------|--------|-------|
+| 2026-12-06 | `896d751` | Whole repository. The docs were migrated to the five-pillar layout and checked against the code at this commit. |
